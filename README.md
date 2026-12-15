@@ -24,8 +24,12 @@
 命令行等价写法：
 
 ```powershell
-dsh plugin --profile desktop add github:PAGITYNEMO/dsh-pdf-reader
+dsh plugin --profile desktop add --ignore-scripts github:PAGITYNEMO/dsh-pdf-reader
 ```
+
+`--ignore-scripts` 会跳过 `tesseract.js` 的可选 postinstall（仅 opencollective 捐赠提示），
+不影响 OCR。若通过 DSH 插件页安装，pnpm 可能提示拦截了 `tesseract.js@7.0.0` 的构建脚本，
+此时选择**允许这些脚本并重试**即可。
 
 也可以先克隆再作为本地插件安装：
 
