@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-pdf-reader
+      name: '@local/dsh-pdf-reader'

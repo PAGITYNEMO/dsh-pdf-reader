@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PDF Reader",
+    "description": "Reads PDF text page by page, with page ranges, outline, bounded output, and automatic OCR for scans (Chinese + English)."
+  }
+}
